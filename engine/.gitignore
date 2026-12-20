@@ -1,0 +1,19 @@
+# Your personal data (copy the *.example files to these names)
+profile.json
+bullet_bank.json
+candidate_notes.md
+tracker/applications_tracker.txt
+
+# Your per-job configs (only the examples are tracked)
+configs/*.json
+!configs/example_*.json
+!configs/cl_example_*.json
+
+# Generated PDFs
+output/
+
+# Local tooling
+__pycache__/
+*.pyc
+.DS_Store
+.claude/settings.local.json

@@ -1,0 +1,67 @@
+diff --git a/generate_resume_pdf.py b/generate_resume_pdf.py
+index d6e4caf..0f3326f 100644
+--- a/generate_resume_pdf.py
++++ b/generate_resume_pdf.py
+@@ -129,31 +129,38 @@ class ResumePDF(FPDF):
+         self.multi_cell(0, self.BODY_LH, text)
+         self.ln(0.3)
+ 
++    # NRResumeBuilder change: text is left-aligned (align="L") instead of
++    # fpdf2's default justified text, which spread words with wide gaps.
+     def body_text(self, text):
+         self.set_font("Helvetica", "", self.BODY_PT)
+         self.set_text_color(30, 30, 30)
+-        self.multi_cell(0, self.BODY_LH, text)
++        self.multi_cell(0, self.BODY_LH, text, align="L")
+ 
+     def bullet(self, text):
+         self.set_font("Helvetica", "", self.BODY_PT)
+         self.set_text_color(30, 30, 30)
+         lh = self.BODY_LH
+         self.cell(3.2, lh, "-")
+-        self.multi_cell(0, lh, text)
++        self.multi_cell(0, lh, text, align="L")
+         self.ln(0.18)
+ 
+     def skill_label_width(self, label):
+         self.set_font("Helvetica", "B", self.BODY_PT)
+-        return max(24, self.get_string_width(label) + 3)
++        return self.get_string_width(label + " ")
+ 
++    # NRResumeBuilder change: a skill row is one paragraph, a bold label
++    # followed by the list, wrapping back to the left margin. The original
++    # padded every label to its own width, so the rows started at different
++    # indents (a "staircase").
+     def skill_row(self, label, value):
+         lh = self.BODY_LH
+-        label_width = self.skill_label_width(label)
++        self.set_x(self.l_margin)
+         self.set_font("Helvetica", "B", self.BODY_PT)
+         self.set_text_color(30, 30, 30)
+-        self.cell(label_width, lh, label)
++        self.write(lh, label + " ")
+         self.set_font("Helvetica", "", self.BODY_PT)
+-        self.multi_cell(0, lh, value)
++        self.write(lh, value)
++        self.ln(lh)
+         self.ln(0.15)
+ 
+     def job_header(self, company, dates):
+@@ -425,7 +432,7 @@ def _render_resume(config, sec_gap=_BASE_SEC, job_gap=_BASE_JOB, edu_gap=_BASE_E
+         pdf.section_header("CERTIFICATIONS")
+         pdf.set_font("Helvetica", "", ResumePDF.BODY_PT)
+         pdf.set_text_color(30, 30, 30)
+-        pdf.multi_cell(0, ResumePDF.BODY_LH, "  |  ".join(config["certifications"]))
++        pdf.multi_cell(0, ResumePDF.BODY_LH, "  |  ".join(config["certifications"]), align="L")
+         pdf.ln(sec_gap)
+ 
+     pdf.section_header("EDUCATION")
+@@ -615,7 +622,7 @@ class CoverLetterPDF(FPDF):
+     def paragraph(self, text):
+         self.set_font("Helvetica", "", 9.5)
+         self.set_text_color(30, 30, 30)
+-        self.multi_cell(0, 4.5, text)
++        self.multi_cell(0, 4.5, text, align="L")
+         self.ln(2.5)
+ 
+     def closing(self, name=NAME):

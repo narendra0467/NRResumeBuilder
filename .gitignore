@@ -1,0 +1,9 @@
+# Private: each person's profile, bullets, notes, configs, PDFs, tracker and app list
+people/
+# Local tools
+.venv/
+.bin/
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store

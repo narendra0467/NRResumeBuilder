@@ -1,0 +1,12 @@
+{
+  "name": "Jordan Rivera",
+  "location": "Denver, CO",
+  "phone": "+1 555-010-0199",
+  "email": "jordan.rivera@example.com",
+  "linkedin": "linkedin.com/in/your-profile",
+  "github": "github.com/your-username",
+  "education": [
+    {"degree": "M.S. in Computer Science", "school": "State University", "year": "2017"},
+    {"degree": "B.S. in Information Systems", "school": "City College", "year": "2015"}
+  ]
+}

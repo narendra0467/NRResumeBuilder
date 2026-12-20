@@ -1,0 +1,13 @@
+{
+  "filename": "Jordan_Rivera_Cover_Letter_ExampleCo_Sr_DE.pdf",
+  "output_dir": "$OUTPUT_DIR",
+  "company": "Example Co.",
+  "date": "January 15, 2027",
+  "hiring_manager": "Hiring Team",
+  "paragraphs": [
+    "I am applying for the Senior Data Engineer role on your data platform team. I have 7+ years building batch and streaming pipelines on Databricks, Snowflake, and AWS, and I like owning the unglamorous parts that make data trustworthy: incremental loads, quality checks, and clear models.",
+    "At Brightline Retail I moved 8 source systems onto a bronze/silver/gold lakehouse and cut monthly compute spend by 35%. I also rebuilt a daily sales load that kept missing its 7am deadline, taking it from 3 hours to 40 minutes, and it has not missed since.",
+    "Before that, at Harbor Health Analytics, I built claims and eligibility pipelines from 6 payer feeds and the star-schema models that three analytics teams still use. That work taught me to treat documentation and data quality as part of the pipeline, not an afterthought.",
+    "Thank you for your time. I would welcome the chance to talk about how I could help your team ship reliable data faster."
+  ]
+}

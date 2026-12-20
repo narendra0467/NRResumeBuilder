@@ -1,0 +1,18 @@
+{
+  "_comment": "Reusable bullets keyed by ID. Reference a key in a config's bullets list, or write a literal string there instead. Fictional example data: replace with your own real work.",
+  "retail_pipeline_perf": "Rebuilt a daily sales fact load that kept missing its 7am deadline: incremental reads and broadcast joins cut runtime from 3 hours to 40 minutes, with no missed deadlines in 8 months",
+  "retail_streaming": "Built a Kafka streaming pipeline handling 5M+ order events per day into Delta Lake, giving store operations near real-time inventory views instead of next-day reports",
+  "retail_dq": "Added automated data quality checks (nulls, duplicates, freshness) to 60+ production pipelines, catching bad upstream loads before they reached finance dashboards",
+  "retail_lakehouse": "Designed bronze/silver/gold lakehouse layers on Databricks for 8 source systems, replacing a legacy warehouse and cutting monthly compute spend by 35%",
+  "retail_self_service": "Published curated, documented datasets that let analysts self-serve, cutting ad-hoc data requests to the engineering team by about half",
+  "retail_cicd": "Set up CI/CD for 30+ data pipelines with GitHub Actions, pytest, and Terraform, so every change ships through code review and automated tests",
+  "health_claims": "Built claims and eligibility pipelines from 6 payer feeds into one standardized model, supporting quality reporting for 2M+ members",
+  "health_airflow": "Migrated 40+ cron jobs to Airflow with retries, alerting, and dependency tracking, cutting overnight failure follow-ups from daily to weekly",
+  "health_dashboards": "Delivered 15 HIPAA-compliant Tableau dashboards for clinical and compliance teams, backed by certified reporting tables",
+  "health_modeling": "Designed star-schema fact and dimension tables with SCD Type 2 history for provider and member data, used across 3 analytics teams",
+  "logistics_sql": "Wrote SQL reporting on shipment and carrier data across 4 warehouses, surfacing late-delivery patterns that shaped carrier contract renewals",
+  "logistics_automation": "Automated weekly operations reports with Python and SQL, replacing 10+ hours per week of manual spreadsheet work",
+  "logistics_etl": "Built SSIS packages loading daily shipment data from 3 regional systems into SQL Server, with validation and error handling",
+  "health_cost": "Tuned Spark jobs on AWS EMR with partition pruning and right-sized clusters, cutting the nightly batch window by 45% and lowering EMR spend by about $4K per month",
+  "logistics_dashboard": "Built a Tableau carrier scorecard used weekly by 12 regional managers, replacing a manually compiled Excel report"
+}

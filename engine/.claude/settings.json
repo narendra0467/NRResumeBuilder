@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 generate_resume_pdf.py:*)",
+      "Bash(grep:*)",
+      "Bash(tail:*)"
+    ]
+  }
+}

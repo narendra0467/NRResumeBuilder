@@ -1,0 +1,103 @@
+{
+  "filename": "Jordan_Rivera_Resume_ExampleCo_Sr_DE.pdf",
+  "output_dir": "$OUTPUT_DIR",
+  "contact_line": "$CONTACT_LINE_GH",
+  "title": "Senior Data Engineer",
+  "summary": "Senior Data Engineer with 7+ years building batch and streaming pipelines on Databricks, Snowflake, and AWS, with a focus on lakehouse design and data quality. Rebuilt a missed-deadline daily load from 3 hours to 40 minutes and cut monthly compute spend 35% by moving 8 source systems onto a bronze/silver/gold lakehouse. Bring retail and healthcare data experience to teams that need reliable, well-modeled data for analytics and reporting.",
+  "skills": [
+    [
+      "Languages:",
+      "Python, SQL, PySpark, Scala"
+    ],
+    [
+      "Data Platforms:",
+      "Databricks, Delta Lake, Snowflake, Kafka"
+    ],
+    [
+      "Orchestration:",
+      "Airflow, dbt, GitHub Actions, Terraform"
+    ],
+    [
+      "Cloud:",
+      "AWS (S3, Glue, EMR), Azure Data Factory"
+    ],
+    [
+      "Data Quality:",
+      "Great Expectations, data contracts, freshness checks"
+    ],
+    [
+      "BI:",
+      "Tableau, Power BI, Looker"
+    ]
+  ],
+  "experience": [
+    {
+      "company": "Brightline Retail Co. - Senior Data Engineer",
+      "dates": "Mar 2022 - Present  |  Remote",
+      "sections": [
+        {
+          "bullets": [
+            "retail_lakehouse",
+            "retail_pipeline_perf",
+            "retail_streaming",
+            "retail_dq",
+            "retail_cicd",
+            "retail_self_service"
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Harbor Health Analytics - Data Engineer",
+      "dates": "Jun 2019 - Feb 2022  |  Denver, CO",
+      "sections": [
+        {
+          "bullets": [
+            "health_claims",
+            "health_modeling",
+            "health_airflow",
+            "health_dashboards",
+            "health_cost"
+          ]
+        }
+      ]
+    },
+    {
+      "company": "Summit Logistics - Data Analyst",
+      "dates": "Jul 2017 - May 2019  |  Denver, CO",
+      "sections": [
+        {
+          "bullets": [
+            "logistics_automation",
+            "logistics_sql",
+            "logistics_dashboard",
+            "Built SSIS packages loading daily shipment data from 3 regional systems into SQL Server, with row-count reconciliation and error alerts"
+          ]
+        }
+      ]
+    }
+  ],
+  "education": "$EDUCATION_WITH_YEARS",
+  "jd_keywords": [
+    "Python",
+    "SQL",
+    "Spark",
+    "Databricks",
+    "Delta Lake",
+    "Snowflake",
+    "Kafka",
+    "Airflow",
+    "Terraform",
+    "AWS",
+    "data quality",
+    "lakehouse",
+    "CI/CD",
+    "streaming",
+    "data modeling",
+    "Tableau"
+  ],
+  "certifications": [
+    "AWS Certified Data Engineer - Associate",
+    "Databricks Certified Data Engineer Associate"
+  ]
+}

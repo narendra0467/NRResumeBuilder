@@ -1,0 +1,26 @@
+APPLICATIONS TRACKER
+====================
+Copy this file to tracker/applications_tracker.txt (gitignored) and keep your log there.
+
+Line format (one application per line, newest at the bottom, just above TOTAL):
+  <#> <Company padded to ~40 chars> <Role (req ID)> <Pay range> <Status> (<YYYY-MM-DD>: <resume filename>, config <key>; <notes: flags, fit, what you tuned>)
+
+Status words:
+  Applied        You submitted the application. Default for every resume built.
+  Resume-ready   Resume built, not submitted yet (recruiter call first, waiting on a decision).
+  Skipped        Flagged a blocker and chose not to apply. Logged under SKIPS, no resume built.
+  Interviewing   Moved past the application.
+  Offer / Rejected / Withdrawn
+
+When you update the log, bump the TOTAL line counts to match.
+
+--------------------------------------------------------------------------------------------------
+1   Example Co.                              Senior Data Engineer (REQ-1234)   $150K-$175K Applied (2027-01-15: Jordan_Rivera_Resume_ExampleCo_Sr_DE.pdf, config example_data_engineer; strong fit; REQ1 lakehouse, REQ2 pipeline reliability, REQ3 data quality; 94% ATS)
+
+SKIPS:
+  - Sample Corp Staff Data Engineer (REQ-999, 2027-01-16 skip; hard blocker = active security clearance required)
+
+TOTAL: 1 entries (1 applied, 0 resume-ready, 1 skipped, 0 interviewing)
+
+ACTIVE CONFIG KEYS:
+  example_data_engineer

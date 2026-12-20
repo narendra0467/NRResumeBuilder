@@ -1,0 +1,7 @@
+* text=auto
+*.command text eol=lf
+*.sh text eol=lf
+*.cmd text eol=crlf
+*.pdf binary
+*.png binary
+*.patch text eol=lf
